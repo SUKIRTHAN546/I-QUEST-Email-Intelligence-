@@ -108,6 +108,7 @@
     },
     {
       "id": "I6",
+      "true_category": "Important",
       "sender": "it.support@rec.edu.in",
       "subject": "ERP Portal Maintenance Notice",
       "body": "The ERP portal will be under maintenance on 19 January 2026 from 10:00 PM to 12:00 AM. Services may be temporarily unavailable.",
