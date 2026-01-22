@@ -1,0 +1,217 @@
+[
+  
+    {
+      "id": "C1",
+      "sender": "controller.exams@rec.edu.in",
+      "subject": "Last Date for End Semester Exam Registration",
+      "body": "All UG students are hereby informed that the last date to register for the End Semester Examinations is 22 January 2026 (5:00 PM). Students who fail to register within the deadline will not be permitted to appear for the examinations. Login to the student portal and complete the registration immediately.",
+      "timestamp": "2026-01-18T09:15:00+05:30"
+    },
+    {
+      "id": "C2",
+      "sender": "placements@rec.edu.in",
+      "subject": "Mandatory Registration for Infosys Placement Drive",
+      "body": "This is to inform all eligible final-year students that registration for the Infosys placement drive closes today at 11:59 PM. Registration is mandatory to be considered for the online assessment. No extensions will be provided.",
+      "timestamp": "2026-01-18T10:45:00+05:30"
+    },
+    {
+      "id": "C3",
+      "sender": "academic.office@rec.edu.in",
+      "subject": "Submission of Course Registration Form – Even Semester",
+      "body": "Students are required to submit the signed course registration form for the Even Semester 2025–26 to the Academic Office on or before 20 January 2026. Non-submission will result in withholding of hall tickets.",
+      "timestamp": "2026-01-17T14:30:00+05:30"
+    },
+    {
+      "id": "C4",
+      "sender": "hostel.office@rec.edu.in",
+      "subject": "Immediate Action Required: Hostel Fee Clearance",
+      "body": "This is a reminder to students with pending hostel fees. Kindly clear the dues by 19 January 2026. Failure to do so will lead to cancellation of hostel accommodation.",
+      "timestamp": "2026-01-18T08:20:00+05:30"
+    },
+    {
+      "id": "C5",
+      "sender": "scholarship.cell@rec.edu.in",
+      "subject": "Deadline Today: State Scholarship Renewal",
+      "body": "Students who have applied for State Government Scholarships must complete the renewal process and upload required documents by today. Incomplete applications will be rejected by the portal.",
+      "timestamp": "2026-01-18T11:05:00+05:30"
+    },
+    {
+      "id": "C6",
+      "sender": "placements@rec.edu.in",
+      "subject": "Shortlisted Candidates – TCS Interview (Action Required)",
+      "body": "The list of shortlisted candidates for the TCS interview round has been uploaded. Shortlisted students must confirm their availability before 6:00 PM today via the placement portal.",
+      "timestamp": "2026-01-18T13:10:00+05:30"
+    },
+    {
+      "id": "C7",
+      "sender": "library@rec.edu.in",
+      "subject": "Overdue Library Books – Final Notice",
+      "body": "This is the final notice for students with overdue library books. Please return the books and clear fines by 19 January 2026 to avoid blocking of exam hall tickets.",
+      "timestamp": "2026-01-17T16:40:00+05:30"
+    },
+    {
+      "id": "C8",
+      "sender": "academic.office@rec.edu.in",
+      "subject": "Correction Window Closing for Student Details",
+      "body": "The correction window for updating personal details in the student portal will close tonight at 11:59 PM. Ensure your name, register number, and course details are accurate.",
+      "timestamp": "2026-01-18T09:50:00+05:30"
+    },
+    {
+      "id": "C9",
+      "sender": "placements@rec.edu.in",
+      "subject": "Aptitude Test Schedule – Cognizant",
+      "body": "The online aptitude test for Cognizant will be conducted on 20 January 2026 at 10:00 AM. Attendance is compulsory for registered candidates. Login credentials will be shared separately.",
+      "timestamp": "2026-01-17T18:00:00+05:30"
+    },
+    {
+      "id": "C10",
+      "sender": "dean.academics@rec.edu.in",
+      "subject": "Mandatory Faculty Feedback Submission",
+      "body": "All students must submit faculty feedback through the ERP portal by 21 January 2026. Feedback submission is mandatory for semester completion.",
+      "timestamp": "2026-01-18T12:25:00+05:30"
+    },
+ 
+    {
+      "id": "I1",
+      "sender": "accounts@rec.edu.in",
+      "subject": "Reminder: Tuition Fee Payment – Even Semester",
+      "body": "Students who have not yet paid the Even Semester tuition fees are requested to do so by 25 January 2026 to avoid late payment charges.",
+      "timestamp": "2026-01-17T10:00:00+05:30"
+    },
+    {
+      "id": "I2",
+      "sender": "training.cell@rec.edu.in",
+      "subject": "Workshop on Resume Building",
+      "body": "A resume building workshop will be conducted on 22 January 2026 in the Seminar Hall. Interested students are requested to register using the Google Form shared.",
+      "timestamp": "2026-01-18T09:00:00+05:30"
+    },
+    {
+      "id": "I3",
+      "sender": "hod.cse@rec.edu.in",
+      "subject": "Department Meeting – II Year CSE",
+      "body": "A department meeting for II Year CSE students is scheduled on 19 January 2026 at 2:00 PM. Attendance is strongly advised.",
+      "timestamp": "2026-01-17T15:20:00+05:30"
+    },
+    {
+      "id": "I4",
+      "sender": "sports@rec.edu.in",
+      "subject": "Selection Trials for College Cricket Team",
+      "body": "Cricket team selection trials will be held on 23 January 2026 at the college ground. Interested students should report by 6:30 AM.",
+      "timestamp": "2026-01-18T07:45:00+05:30"
+    },
+    {
+      "id": "I5",
+      "sender": "nss@rec.edu.in",
+      "subject": "NSS Orientation Program",
+      "body": "All registered NSS volunteers are requested to attend the orientation program scheduled for 21 January 2026 in the Open Auditorium.",
+      "timestamp": "2026-01-17T11:30:00+05:30"
+    },
+    {
+      "id": "I6",
+      "sender": "it.support@rec.edu.in",
+      "subject": "ERP Portal Maintenance Notice",
+      "body": "The ERP portal will be under maintenance on 19 January 2026 from 10:00 PM to 12:00 AM. Services may be temporarily unavailable.",
+      "timestamp": "2026-01-18T14:10:00+05:30"
+    },
+    {
+      "id": "I7",
+      "sender": "alumni.cell@rec.edu.in",
+      "subject": "Alumni Interaction Session",
+      "body": "An alumni interaction session with REC graduates working in top MNCs will be held on 24 January 2026. All students are welcome to attend.",
+      "timestamp": "2026-01-17T17:10:00+05:30"
+    },
+    {
+      "id": "I8",
+      "sender": "research.cell@rec.edu.in",
+      "subject": "Call for Student Research Proposals",
+      "body": "Students interested in submitting research proposals under faculty mentorship can apply by 30 January 2026. Details are available on the college website.",
+      "timestamp": "2026-01-18T10:30:00+05:30"
+    },
+    {
+      "id": "I9",
+      "sender": "transport@rec.edu.in",
+      "subject": "Bus Pass Renewal Information",
+      "body": "Students using college transport are informed that bus pass renewal for the Even Semester will begin from 20 January 2026.",
+      "timestamp": "2026-01-17T09:40:00+05:30"
+    },
+    {
+      "id": "I10",
+      "sender": "placement.training@rec.edu.in",
+      "subject": "Soft Skills Training Schedule",
+      "body": "Soft skills training sessions for pre-final year students will commence from 22 January 2026. The detailed timetable is attached.",
+      "timestamp": "2026-01-18T11:55:00+05:30"
+    },
+  
+  
+    {
+      "id": "G1",
+      "sender": "cultural.club@rec.edu.in",
+      "subject": "Registrations Open – Cultural Fest 2026",
+      "body": "Registrations are now open for various events in the Annual Cultural Fest 2026. Interested students can register through the club desk.",
+      "timestamp": "2026-01-17T13:00:00+05:30"
+    },
+    {
+      "id": "G2",
+      "sender": "coding.club@rec.edu.in",
+      "subject": "Weekly Coding Contest",
+      "body": "The Coding Club will be conducting its weekly coding contest this Saturday at 7:00 PM. All skill levels are welcome.",
+      "timestamp": "2026-01-18T15:00:00+05:30"
+    },
+    {
+      "id": "G3",
+      "sender": "eco.club@rec.edu.in",
+      "subject": "Tree Plantation Drive",
+      "body": "The Eco Club is organizing a tree plantation drive on 26 January 2026. Volunteers are invited to participate.",
+      "timestamp": "2026-01-17T08:30:00+05:30"
+    },
+    {
+      "id": "G4",
+      "sender": "library@rec.edu.in",
+      "subject": "New Arrivals in the Library",
+      "body": "New textbooks and competitive exam preparation books have been added to the library. Students are encouraged to make use of them.",
+      "timestamp": "2026-01-18T09:35:00+05:30"
+    },
+    {
+      "id": "G5",
+      "sender": "student.council@rec.edu.in",
+      "subject": "Republic Day Celebrations",
+      "body": "Students are invited to attend the Republic Day celebrations to be held on 26 January 2026 at the college ground.",
+      "timestamp": "2026-01-17T16:00:00+05:30"
+    },
+    {
+      "id": "G6",
+      "sender": "photography.club@rec.edu.in",
+      "subject": "Photography Walk – Campus Edition",
+      "body": "Join us for a campus photography walk this Sunday morning. Bring your cameras or smartphones.",
+      "timestamp": "2026-01-18T07:20:00+05:30"
+    },
+    {
+      "id": "G7",
+      "sender": "innovation.cell@rec.edu.in",
+      "subject": "Idea Submission – Innovation Challenge",
+      "body": "Students can submit innovative ideas for the upcoming Innovation Challenge. Selected teams will receive mentorship.",
+      "timestamp": "2026-01-17T12:10:00+05:30"
+    },
+    {
+      "id": "G8",
+      "sender": "yoga.club@rec.edu.in",
+      "subject": "Morning Yoga Sessions",
+      "body": "The Yoga Club will be conducting morning yoga sessions every weekday from 6:00 AM to 7:00 AM at the indoor stadium.",
+      "timestamp": "2026-01-18T06:00:00+05:30"
+    },
+    {
+      "id": "G9",
+      "sender": "placement.news@rec.edu.in",
+      "subject": "Congratulations to Placed Students",
+      "body": "The Placement Cell congratulates all students who have been placed in the recent recruitment drives. We wish you continued success.",
+      "timestamp": "2026-01-17T19:00:00+05:30"
+    },
+    {
+      "id": "G10",
+      "sender": "principal@rec.edu.in",
+      "subject": "New Year Greetings",
+      "body": "Wishing all students and staff a happy and successful New Year 2026. Let us work together towards excellence.",
+      "timestamp": "2026-01-01T09:00:00+05:30"
+    }
+  
+  ]
