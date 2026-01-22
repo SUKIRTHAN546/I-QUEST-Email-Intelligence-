@@ -1,7 +1,7 @@
 import json
 from classifier import classify_email
 
-with open("data/sample_emails.json") as f:
+with open("/workspaces/I-QUEST-Email-Intelligence-/I-QUEST/data/sample_emails.json") as f:
     emails = json.load(f)
 
 for email in emails:
