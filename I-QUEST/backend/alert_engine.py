@@ -16,11 +16,24 @@ def compute_urgency(deadline):
     else:
         return "NORMAL", hours_left
 
-def should_send_whatsapp(category, urgency_level):
+def should_send_whatsapp(category, urgency, sender):
+    sender = sender.lower()
+
+    # ❌ Never send for General
     if category != "Critical":
         return False
 
-    if urgency_level in ["CRITICAL", "REMINDER"]:
+    # ❌ Never send expired
+    if urgency in ["EXPIRED", None]:
+        return False
+
+    # ✅ Always send for placement / exams
+    priority_sender_keywords = ["placement", "tpo", "exam", "coe", "hod"]
+    if any(k in sender for k in priority_sender_keywords):
+        return True
+
+    # ✅ Send only if deadline is close
+    if urgency in ["CRITICAL", "REMINDER"]:
         return True
 
     return False

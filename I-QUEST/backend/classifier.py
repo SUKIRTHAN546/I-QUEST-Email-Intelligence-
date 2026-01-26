@@ -1,38 +1,25 @@
-CRITICAL_KEYWORDS = [
-    "deadline", "mandatory", "urgent", "exam",
-    "placement", "submit", "last date","meeting"
-]
-
-IMPORTANT_KEYWORDS = [
-    "workshop", "fee", "registration",
-    "assessment"
-]
-PRIORITY_SENDERS = [ "iic@rajalakshmi.edu.in",
-    "examcell@college.edu",
-    "admin@college.edu"
-]
-
-
-
+from config import PRIORITY_SENDERS
 
 def classify_email(email):
-    score = 0
-    text = (email["subject"] + " " + email["body"]).lower()
+    sender = email.get("sender", "").lower()
+    subject = email.get("subject", "").lower()
+    body = email.get("body", "").lower()
 
-    for kw in CRITICAL_KEYWORDS:
-        if kw in text:
-            score += 2
+    text = subject + " " + body
 
-    for kw in IMPORTANT_KEYWORDS:
-        if kw in text:
-            score += 1
+    # 🔴 STEP 1: Sender-based override (HIGHEST PRIORITY)
+    for category, keywords in PRIORITY_SENDERS.items():
+        for kw in keywords:
+            if kw in sender:
+                return "Critical"
 
-    if email["sender"] in PRIORITY_SENDERS:
-        score += 2
+    # 🟠 STEP 2: Content-based NLP / keyword logic
+    critical_keywords = ["mandatory", "deadline", "last date", "final", "immediate"]
+    important_keywords = ["submit", "registration", "apply", "exam"]
 
-    if score >= 4:
+    if any(k in text for k in critical_keywords):
         return "Critical"
-    elif score >= 2:
+    elif any(k in text for k in important_keywords):
         return "Important"
     else:
         return "General"

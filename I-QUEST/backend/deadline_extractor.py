@@ -17,7 +17,7 @@ TIME_PATTERN = r"\b(\d{1,2}:\d{2}\s?(?:AM|PM)|\d{1,2}\s?(?:AM|PM))\b"
 from dateutil import parser
 
 def extract_deadline(text: str):
-    print("🔍 TEXT RECEIVED:", text)
+    
     now = datetime.now()
 
     if "today" in text.lower():

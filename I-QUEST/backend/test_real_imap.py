@@ -16,24 +16,22 @@ for email in emails:
     deadline = extract_deadline(text)
     urgency, hours_left = compute_urgency(deadline)
 
-    print("\nSUBJECT:", email["subject"])
-    print("CATEGORY:", category)
-    print("DEADLINE:", deadline)
-    print("URGENCY:", urgency)
-
-    if category in ["Critical", "Important"]:
+    # 🔕 Ignore non-critical emails completely
+    if category != "Critical":
+        continue
+    else:
         summary = summarize_email(text)
+        if should_send_whatsapp(category, urgency, email["sender"]):
+            message = f"""
+            🚨 ACADEMIC ALERT
+
+            {summary}
+
+            Please check your email for details.
+            """
+            send_whatsapp_alert(PHONE_NUMBER, message)
+
+
+        print("\n🚨 CRITICAL EMAIL DETECTED")
         print("SUMMARY:", summary)
 
-    if should_send_whatsapp(category, urgency):
-        message = f"""
-⚠️ URGENT ACADEMIC ALERT
-
-{summary}
-
-Deadline in {int(hours_left)} hours.
-Please check your email.
-"""
-        send_whatsapp_alert(PHONE_NUMBER, message)
-
-    print("-" * 60)
