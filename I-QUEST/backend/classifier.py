@@ -1,13 +1,13 @@
 CRITICAL_KEYWORDS = [
     "deadline", "mandatory", "urgent", "exam",
-    "placement", "submit", "last date"
+    "placement", "submit", "last date","meeting"
 ]
 
 IMPORTANT_KEYWORDS = [
     "workshop", "fee", "registration",
-    "assessment", "meeting"
+    "assessment"
 ]
-PRIORITY_SENDERS = [ "placement@college.edu",
+PRIORITY_SENDERS = [ "iic@rajalakshmi.edu.in",
     "examcell@college.edu",
     "admin@college.edu"
 ]

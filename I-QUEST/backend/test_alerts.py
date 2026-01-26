@@ -7,7 +7,7 @@ from whatsapp_service import send_whatsapp_alert
 
 PHONE_NUMBER = "+91XXXXXXXXXX"
 
-with open("data/sample_emails.json") as f:
+with open("I-QUEST/data/sample_emails.json") as f:
     emails = json.load(f)
 
 for email in emails:

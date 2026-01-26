@@ -8,5 +8,5 @@ for email in emails:
     category = classify_email(email)
     print(f"ID: {email['id']} | Subject: {email['subject']}")
     print(" → Predicted Category:", category)
-    print("-" * 60)
+    print("-" * 60) 
     
